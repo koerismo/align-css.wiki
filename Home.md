@@ -46,4 +46,20 @@
 - `shadowed`		Adds a shadow.
 - `inline`		Makes the element have no padding and elements within it have no margin or border radius.
 ---
-- `list`		Adds lines between the element's immediate children.
+- `divide`		Adds lines between the element's immediate children.
+- `center`		Centers the element's immediate children.
+---
+- `mwidth-min`		Defines the max width of the element between a range of approx, 40-60em.
+- `mwidth-med`
+- `mwidth-max`
+---
+- `padding-none`	Defines the padding of the element between a range of 0-15px.
+- `padding-min`
+- `padding-med`
+- `padding-max`
+---
+- `margin-none`		Defines the margin of the element between a range of 0-15px.
+- `margin-min`
+- `margin-med`
+- `margin-max`
+- `margin-auto`		*This doubles as a way to center the element, but it causes the element to shrink to the smallest possible size*

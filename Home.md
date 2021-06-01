@@ -46,4 +46,4 @@
 - `shadowed`		Adds a shadow.
 - `inline`		Makes the element have no padding and elements within it have no margin or border radius.
 ---
-- `list`		Gives the element's children list-like formatting.
+- `list`		Adds lines between the element's immediate children.

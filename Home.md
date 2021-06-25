@@ -63,6 +63,9 @@
 - `margin-med`
 - `margin-max`
 - `margin-auto`		*This doubles as a way to center the element, but it causes the element to shrink to the smallest possible size*
+---
+- `invert-when-light`		Apply an invert filter to the element when the user is using the light theme.
+- `invert-when-dark`		Apply an invert filter to the element when the user is using the dark theme.
 
 ### Element-Specific Classes
 - `brand` *(Only works in `<nav>`)* Enlarges text, for use in a navbar's title.

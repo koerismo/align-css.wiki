@@ -63,3 +63,6 @@
 - `margin-med`
 - `margin-max`
 - `margin-auto`		*This doubles as a way to center the element, but it causes the element to shrink to the smallest possible size*
+
+### Element-Specific Classes
+- `brand` *(Only works in `<nav>`)* Enlarges text, for use in a navbar's title.

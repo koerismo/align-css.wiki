@@ -3,11 +3,11 @@
 
 ### Variables
 ```
-	--text-light: #444;				// Secondary text color
-	--text-dark: #222;				// Primary text color
+	--text-color-light: #444;			// Secondary text color
+	--text-color-dark: #222;			// Primary text color
 
-	--text-link-disabled: #555;			// Enabled link color
-	--text-link-enabled: #3c86e6;			// Disabled link color
+	--link-color-disabled: #555;			// Enabled link color
+	--link-color-enabled: #3c86e6;			// Disabled link color
 
 	--color-highlight: #69aaff;			// Highlight color
 	--color-highlight-transparent: #3c86e638;	// Highlight color, but somewhat transparent
